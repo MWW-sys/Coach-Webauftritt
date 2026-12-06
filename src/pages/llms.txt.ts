@@ -17,6 +17,8 @@ ${GESCHICHTE_SICHTBAR ? `- [Meine Geschichte](${url('/meine-geschichte')}): Waru
 - E-Mail: ${SITE.email}
 - Telefon: ${SITE.phoneDisplay}
 - Erstgespräch kostenlos
+- Preise: vor Ort ${SITE.preise.vorOrt} € pro Stunde (60 Minuten), der Stundensatz sinkt mit jeder weiteren Stunde; online ${SITE.preise.online} € pro Stunde
+- Praxisräume in ${SITE.praxisraeume.join(' und in ')}
 `;
   return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

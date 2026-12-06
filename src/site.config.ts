@@ -14,7 +14,7 @@ export const STIMMEN_OEFFENTLICH = true;
 
 // IHK-Zertifikat (Mario, 01.11.2026): Bis zum 6.11.2026 steht an beiden Stellen „ab 6.11.“ dabei.
 // Am 6.11. führt Mario den vorbereiteten Pull Request zusammen, der hier false durch true ersetzt.
-export const ZERTIFIKAT_ERHALTEN = false;
+export const ZERTIFIKAT_ERHALTEN = true;
 export const ZERTIFIKAT_KOPF = 'IHK-zertifizierter systemischer Coach' + (ZERTIFIKAT_ERHALTEN ? '' : ' (ab\u00a06.11.)');
 
 // Beschreibung für Google, neuer Leitsatz, freigegeben von Mario am 02.11.2026 (Textwerkstatt)
@@ -22,7 +22,8 @@ export const BESCHREIBUNG = 'Landest du immer wieder an derselben Stelle? Coachi
 
 export const SITE = {
   name: 'Mario Wochner',
-  brand: 'Mario Wochner · Coaching aus Erfahrung',
+  // Name in Fußzeile, beim Teilen, in den strukturierten Daten und in llms.txt (Mario, 06.12.2026)
+  brand: 'Mario Wochner · Coaching für Muster in Beziehungen',
   email: 'coach@mario-wochner.de',
   phone: '+4915563417899',
   phoneDisplay: '0155 63417899',
@@ -34,11 +35,10 @@ export const SITE = {
     linkedin: 'https://www.linkedin.com/in/mario-wochner-412860373/',
     instagram: 'https://www.instagram.com/mario_on_offroad/',
   },
-  // Preise, freigegeben von Mario am 02.11.2026 (Textwerkstatt)
-  preise: {
-    einzel: { '60 Minuten': 80, '90 Minuten': 120, '2 × 90 Minuten': 220, '3 × 90 Minuten': 300 },
-    paar: { '60 Minuten': 110, '90 Minuten': 160, '2 × 90 Minuten': 300, '3 × 90 Minuten': 420 },
-  },
+  // Preise je Stunde (60 Minuten), Preis-Paket freigegeben von Mario am 06.12.2026.
+  // Vor Ort sinkt der Stundensatz mit jeder weiteren Stunde (150, 140, 130, 120 €), die Staffel erklärt Mario im Erstgespräch.
+  preise: { vorOrt: 150, online: 120 },
+  praxisraeume: ['Wolfsburg', 'Berlin'],
 };
 
 // Zeile im Fußbereich: sichtbarer, ehrlicher Ortsbezug für Suchmaschinen
